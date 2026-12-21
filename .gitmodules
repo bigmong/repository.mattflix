@@ -1,3 +1,6 @@
 [submodule "omega/plugin.video.mattflix.helper"]
 	path = omega/plugin.video.mattflix.helper
 	url = https://github.com/bigmong/plugin.video.mattflix.helper.git
+[submodule "omega/script.mattflix.cameras"]
+	path = omega/script.mattflix.cameras
+	url = https://github.com/bigmong/script.mattflix.cameras.git
